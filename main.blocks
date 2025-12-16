@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id=":-!w3xwn^]mvA].%}Y1u">myImage</variable></variables><block type="device_forever" id="bJ4e,u/^RU19e1oZ6dq#" x="214" y="-235"><statement name="HANDLER"><block type="music_playable_play" id=",1=UY}2,8Yc[$.lvaV`9"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_string_playable" id="|]q~M._UzD#un2C,Erw`"><value name="melody"><shadow type="melody_editor" id="cOV8*V+)9gQvUj!*2[RZ"><field name="melody">"E C5 C D C5 D C F "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="+,V)]i4]#y*Cwom$l^q|"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">500</field></shadow></value></shadow></value><next><block type="continue_keyword" id="cIs@xqYs[KhRKY=!+iCm"><next><block type="break_keyword" id="`W;~(1Y8p,@|:}Wbk$JI"><next><block type="game_pause" id="sPHR8dIFFV@z=c`Ei`3S"><next><block type="device_show_leds" id="y2YoIjOtEB~@d|ZTOC^N"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        . . # . . 
+        . # # # . 
+        # . # . #
+        `</field><next><block type="device_show_image_offset" id="*+{2DQ;Cb*)Qq,^E@z;n"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="qyW]p[slS6b+Xv=GZrt;"><field name="VAR" id=":-!w3xwn^]mvA].%}Y1u">myImage</field></block></value><value name="offset"><shadow type="math_number" id="gDo(#a}0RHFl}#o)=/~O"><field name="NUM">0</field></shadow></value><value name="interval"><shadow type="math_number" id="e@VgC}lxI7#tgr!Gr6^B"><field name="NUM">400</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="builtin_image" id="I3:GC5Q:);.KI]Ff|3oz" disabled-reasons="pxt_automatic_disabled" x="285" y="-79"><field name="i">IconNames.House</field></block><block type="device_forever" id="Kp*YE}%=iN:s|2y1wK8u" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="6N4:R?D:u.ZHvo9FgWwv"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . # . #
+        `</field></block></statement></block><block type="device_build_image" id="I%IVO9u=jkNet9.Cek]F" disabled-reasons="pxt_automatic_disabled" x="42" y="262"><field name="LEDS">`
+        # # . # # 
+        # # # # # 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field></block><block type="text_join" id="*W/Ev(,FWhYTj?q*PFf5" disabled-reasons="pxt_automatic_disabled" x="292" y="287"><mutation items="3"></mutation><value name="ADD0"><shadow type="text" id="(?vyyU(bKjFoZSF=T{r{" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Flashing Heart</field></shadow></value><value name="ADD1"><shadow type="text" id="?SOY0ykH)l?~|td|p^nb" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">World</field></shadow></value><value name="ADD2"><shadow type="text" id="*Tb;W/CrNT).tlsbDTp." disabled-reasons="pxt_automatic_disabled"><field name="TEXT">10</field></shadow></value></block></xml>
